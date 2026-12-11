@@ -189,3 +189,14 @@ flowchart LR
 
 - **Thiết kế Cơ sở dữ liệu:** [`docs/plans/database/conceptual-erd.md`](./docs/plans/database/conceptual-erd.md), [`docs/plans/database/database-design.md`](./docs/plans/database/database-design.md)
 - **Báo cáo Kiểm thử:** [`docs/plans/system-test/SYSTEM_TEST_REPORT.md`](./docs/plans/system-test/SYSTEM_TEST_REPORT.md), [`docs/plans/system-test/UNIT_TEST_REPORT.md`](./docs/plans/system-test/UNIT_TEST_REPORT.md)
+
+---
+
+## 6. Tài khoản Test theo Vai trò
+
+| Vai trò | Phạm vi | Email | Mật khẩu |
+|---|---|---|---|
+| **Customer (`USER`)** | Toàn hệ thống | `customer1@cinema.local` | `12345678` |
+| **Admin (`ADMIN`)** | Toàn hệ thống | `admin@cinema.local` | `12345678` |
+| **Manager (`MANAGER`)** | Chi nhánh Nam Sài Gòn | `manager.namsaigon@cinema.local` | `12345678` |
+| **Staff (`STAFF`)** | Chi nhánh Nam Sài Gòn | `staff.namsaigon@cinema.local` | `12345678` |
